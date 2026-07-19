@@ -23,11 +23,11 @@ const experiments = [
     id: "ZERO-Q22R-002",
     family: "Zero",
     title: "Q2.2-R seed 2",
-    status: "Blocked",
-    statusClass: "blocked",
+    status: "Grounded",
+    statusClass: "grounded",
     summary:
-      "The published report passes seed 2, but the repository omits the selected model and source data. No evidence is registered.",
-    facts: ["seed 2 report: pass", "model artifact absent", "seeds 1 + 3 required"],
+      "The selected model is public and hash-pinned. A fresh-checkout deterministic replay registered seed-2 evidence without claiming family promotion.",
+    facts: ["97.6% exact requests", "1.919% replay regression", "seeds 1 + 3 required"],
   },
   {
     id: "SHARED-Q22R-001",
@@ -235,8 +235,8 @@ export default function Home() {
             </div>
             <div>
               <span className="contract-label">ZERO</span>
-              <strong>Blocked</strong>
-              <small>upstream artifacts</small>
+              <strong>Grounded</strong>
+              <small>seed 2 · public model</small>
             </div>
           </div>
           <div className="ledger-chain" aria-hidden="true">
@@ -388,6 +388,25 @@ export default function Home() {
           <div><span>Float baseline</span><strong>40,847,697</strong><small>millibits</small></div>
           <div><span>Eval targets</span><strong>5,896</strong><small>full frozen surface</small></div>
           <div><span>Zero-probability</span><strong>0</strong><small>candidate windows</small></div>
+        </div>
+      </section>
+
+      <section className="results-section" aria-labelledby="zero-heading">
+        <div className="results-copy">
+          <p className="kicker">Grounded replay · Zero</p>
+          <h2 id="zero-heading">Seed 2 crossed the evidence boundary.</h2>
+          <p>
+            The recovered Q2.2-R model matches the frozen selected-model hash. A
+            fresh public checkout replayed the full seed surface, rejected no
+            state mutations, and registered deterministic evidence scoped only
+            to seed 2. Seeds 1 and 3 remain the promotion gate.
+          </p>
+        </div>
+        <div className="result-grid">
+          <div><span>Exact requests</span><strong>97.6%</strong><small>frozen request surface</small></div>
+          <div><span>Exact artifacts</span><strong>97.6%</strong><small>frozen artifact surface</small></div>
+          <div><span>Replay regression</span><strong>1.919%</strong><small>within frozen gate</small></div>
+          <div><span>Rejected mutations</span><strong>0</strong><small>seed-2 replay</small></div>
         </div>
       </section>
 
