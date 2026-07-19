@@ -46,8 +46,11 @@ test("publishes honest experiment states", async () => {
   assert.match(html, /Integer successor v2/);
   assert.match(html, /25,347,655/);
   assert.match(html, /Q2\.2-R seed 2/);
-  assert.match(html, /repository omits the selected model and source data/);
-  assert.match(html, /No evidence is registered/);
+  assert.match(html, /selected model is public and hash-pinned/i);
+  assert.match(html, /97\.6% exact requests/);
+  assert.match(html, /Seeds 1 and 3 remain the promotion gate/);
+  assert.doesNotMatch(html, /repository omits the selected model and source data/);
+  assert.doesNotMatch(html, /No evidence is registered/);
   assert.match(html, /Ready to freeze/);
   assert.match(html, /signed epoch policy/i);
 });
