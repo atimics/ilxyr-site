@@ -13,12 +13,15 @@ const geistMono = Geist_Mono({
 });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ??
-  "https://ilxyr-research.rati-ai.chatgpt.site";
+  "https://atimics.github.io/ilxyr-site";
 const baseUrl = new URL(siteUrl);
-const title = "ilXyr — Fund uncertainty. Settle in evidence.";
+const title = "ilXyr Experiments — Run the claim. Keep the evidence.";
 const description =
-  "A cloud-agnostic research control plane for human and model collaborators, built around immutable experiment contracts and tamper-evident evidence.";
-const image = new URL(`${baseUrl.pathname.replace(/\/$/, "")}/og.png`, baseUrl.origin).toString();
+  "The public guide to ilXyr experiments, evidence lanes, grounded baselines, run readiness, and the first forward research cycle.";
+const image = new URL(
+  `${baseUrl.pathname.replace(/\/$/, "")}/og-experiments.png`,
+  baseUrl.origin,
+).toString();
 
 export const metadata: Metadata = {
   metadataBase: baseUrl,
