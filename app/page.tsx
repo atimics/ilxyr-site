@@ -338,7 +338,6 @@ export default function Home() {
       <footer>
         <div className="footer-brand">
           <a className="wordmark inverse" href="#top">il<span>X</span>yr</a>
-          <p>Intelligent Lab eXperiment Yielding Research</p>
         </div>
         <div className="footer-links">
           <a href="#protocol">Protocol</a>
