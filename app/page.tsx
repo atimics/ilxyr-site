@@ -16,7 +16,7 @@ const experiments = [
     status: "Grounded",
     statusClass: "grounded",
     summary:
-      "A clean-commit deterministic replay registered the frozen headline result with an exact source-snapshot attestation.",
+      "A fresh checkout of the remote-advertised commit replayed the frozen headline with an exact source-snapshot attestation. NSRL access remains private.",
     facts: ["5,896 targets", "25,347,655 millibits", "0 zero-probability windows"],
   },
   {
@@ -27,7 +27,17 @@ const experiments = [
     statusClass: "grounded",
     summary:
       "The selected model is public and hash-pinned. A fresh-checkout deterministic replay registered seed-2 evidence without claiming family promotion.",
-    facts: ["97.6% exact requests", "1.919% replay regression", "seeds 1 + 3 required"],
+    facts: ["97.6% exact requests", "1.919% replay regression", "1 of 3 seeds passed"],
+  },
+  {
+    id: "ZERO-Q22R-ALL",
+    family: "Zero",
+    title: "Q2.2-R family decision",
+    status: "Grounded no-go",
+    statusClass: "blocked",
+    summary:
+      "All three declared seeds completed. Seeds 1 and 3 crossed the frozen replay stop and still missed four quantity gates, so ZERO.4 is not promoted.",
+    facts: ["1 go · 2 no-go", "0 failed-seed promotion evals", "ZERO.3 remains current"],
   },
   {
     id: "SHARED-Q22R-001",
@@ -84,7 +94,7 @@ const runbook = [
   {
     number: "01",
     title: "Name the claim",
-    copy: "One falsifiable sentence, one baseline, and one primary metric. If the result cannot be wrong, it is not ready.",
+    copy: "One new falsifiable sentence, one baseline, and one primary metric. Q2.2-R is closed; a follow-up must be separately preregistered.",
   },
   {
     number: "02",
@@ -123,9 +133,9 @@ const roadmap = [
   },
   {
     version: "EXP-001",
-    title: "First forward experiment",
+    title: "Faculty/replay follow-up",
     status: "Next",
-    copy: "Choose and freeze the first new claim. The control plane is ready; the scientific contract is the remaining decision.",
+    copy: "Freeze a new hypothesis for the observed quantity-versus-replay conflict. The completed Q2.2-R no-go cannot be edited or rerun into promotion.",
   },
   {
     version: "V1.2",
@@ -174,9 +184,9 @@ export default function Home() {
             Keep the <em>evidence.</em>
           </h1>
           <p className="hero-lede">
-            ilXyr is ready for its first forward experiment. The machinery is
-            verified; the next real decision is scientific: which claim deserves
-            the first frozen contract, independent forecasts, and signed compute.
+            The bootstrap replications are settled: one Zero seed passed, two
+            failed, and the family was not promoted. ilXyr is ready for the first
+            forward contract built from that result—not a rewrite of it.
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#experiments">
@@ -187,14 +197,14 @@ export default function Home() {
             </a>
           </div>
           <p className="hero-note">
-            Ready to run does not mean ready to claim. Contracts first; evidence last.
+            A no-go is evidence. The next hypothesis starts with a new contract.
           </p>
         </div>
 
         <div className="contract-shell" id="readiness" aria-label="Laboratory readiness record">
           <div className="contract-topline">
             <span>Laboratory readiness</span>
-            <span className="hash">review · 2026-07-18</span>
+            <span className="hash">evidence audit · 2026-07-19</span>
           </div>
           <div className="contract-title">
             <div>
@@ -235,8 +245,8 @@ export default function Home() {
             </div>
             <div>
               <span className="contract-label">ZERO</span>
-              <strong>Grounded</strong>
-              <small>seed 2 · public model</small>
+              <strong>No-go</strong>
+              <small>1 / 3 seeds passed</small>
             </div>
           </div>
           <div className="ledger-chain" aria-hidden="true">
@@ -258,7 +268,7 @@ export default function Home() {
       <section className="guide-section" id="experiments">
         <div className="section-heading">
           <p className="kicker">Experiment registry</p>
-          <h2>What ran.<br />What can run next.</h2>
+          <h2>What ran.<br />What the result permits next.</h2>
           <p>
             Reports, grounded evidence, and forward experiments are different
             states. The registry makes that distinction visible before a result
@@ -288,9 +298,9 @@ export default function Home() {
         <div className="registry-note">
           <span>Readiness call</span>
           <p>
-            The system can run EXP-001 now. A new claim, baseline, eval surface,
-            outcome contract, and signed epoch budget still need to be chosen;
-            ilXyr will not invent them on the operator&apos;s behalf.
+            The system can run EXP-001 now, but it cannot reopen Q2.2-R. The next
+            attempt needs a new claim, baseline, eval surface, outcome contract,
+            independent forecasts, and signed epoch budget.
           </p>
         </div>
       </section>
@@ -378,9 +388,11 @@ export default function Home() {
           <p className="kicker">Grounded baseline · Solomon</p>
           <h2 id="solomon-heading">One real replay already crossed the boundary.</h2>
           <p>
-            The integer-transformer successor replayed from a clean local commit,
-            attested its exact source snapshot, passed its frozen checker, entered
-            the retro lane, and left a verifiable five-event ledger trail.
+            The integer-transformer successor replayed from a fresh checkout of
+            the remote-advertised commit, attested its exact source snapshot,
+            passed its frozen checker, entered the retro lane, and left a
+            verifiable five-event ledger trail. The source repository remains
+            private rather than publicly cloneable.
           </p>
         </div>
         <div className="result-grid">
@@ -394,19 +406,20 @@ export default function Home() {
       <section className="results-section" aria-labelledby="zero-heading">
         <div className="results-copy">
           <p className="kicker">Grounded replay · Zero</p>
-          <h2 id="zero-heading">Seed 2 crossed the evidence boundary.</h2>
+          <h2 id="zero-heading">The family crossed the evidence boundary—and stopped.</h2>
           <p>
-            The recovered Q2.2-R model matches the frozen selected-model hash. A
-            fresh public checkout replayed the full seed surface, rejected no
-            state mutations, and registered deterministic evidence scoped only
-            to seed 2. Seeds 1 and 3 remain the promotion gate.
+            Seed 2 passed from a public hash-pinned model. Seeds 1 and 3 then ran
+            the frozen policy and both produced valid no-go records. The
+            published aggregate replayed in a fresh ledger with promotion
+            eligibility set to zero; neither failed seed touched its disjoint
+            promotion split.
           </p>
         </div>
         <div className="result-grid">
-          <div><span>Exact requests</span><strong>97.6%</strong><small>frozen request surface</small></div>
-          <div><span>Exact artifacts</span><strong>97.6%</strong><small>frozen artifact surface</small></div>
-          <div><span>Replay regression</span><strong>1.919%</strong><small>within frozen gate</small></div>
-          <div><span>Rejected mutations</span><strong>0</strong><small>seed-2 replay</small></div>
+          <div><span>Family decision</span><strong>1 / 3</strong><small>declared seeds passed</small></div>
+          <div><span>Seed 1</span><strong>81.8%</strong><small>operation · 2.685% replay</small></div>
+          <div><span>Seed 2</span><strong>97.6%</strong><small>operation · 1.919% replay</small></div>
+          <div><span>Seed 3</span><strong>76.4%</strong><small>operation · 2.587% replay</small></div>
         </div>
       </section>
 
@@ -440,7 +453,7 @@ export default function Home() {
       <section className="roadmap-section" id="roadmap">
         <div className="section-heading compact">
           <p className="kicker">The route ahead</p>
-          <h2>Protocol ready.<br />First claim next.</h2>
+          <h2>Protocol ready.<br />New hypothesis next.</h2>
         </div>
         <div className="roadmap-grid">
           {roadmap.map((item) => (
@@ -459,7 +472,7 @@ export default function Home() {
       <section className="closing">
         <span className="closing-index">ILXYR / EXP-001</span>
         <h2>
-          The lab is ready.<br />Now choose a claim worth <em>risking.</em>
+          The lab kept the no-go.<br />Now choose a new claim worth <em>risking.</em>
         </h2>
         <a className="button button-dark" href="#runbook">
           Prepare the contract <span aria-hidden="true">→</span>

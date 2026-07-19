@@ -17,9 +17,9 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ??
 const baseUrl = new URL(siteUrl);
 const title = "ilXyr Experiments — Run the claim. Keep the evidence.";
 const description =
-  "The public guide to ilXyr experiments, evidence lanes, grounded baselines, run readiness, and the first forward research cycle.";
+  "The public guide to ilXyr experiments, including the grounded Zero Q2.2-R one-go/two-no-go decision and the next forward research gate.";
 const image = new URL(
-  `${baseUrl.pathname.replace(/\/$/, "")}/og-experiments.png`,
+  `${baseUrl.pathname.replace(/\/$/, "")}/og-experiments-v2.png`,
   baseUrl.origin,
 ).toString();
 
